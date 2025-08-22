@@ -1,0 +1,10 @@
+# Google Apps Script設定ファイル
+.clasp.json
+
+# srcフォルダ（claspで使用）
+src/
+
+# その他
+.DS_Store
+*.log
+node_modules/
